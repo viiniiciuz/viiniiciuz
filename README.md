@@ -1,12 +1,12 @@
-<h1 align="center">Oi, eu sou o Vinicius 👋</h1>
+<h1>Oi, eu sou o Vinicius 👋</h1>
 
-<p align="center"><b>Designer Gráfico & Web Designer · Brasília</b></p>
+<p><b>Designer Gráfico & Web Designer · Brasília</b></p>
 
-<p align="center">
+<p>
 Transformo marcas invisíveis em marcas que vendem. Crio <b>identidades visuais</b>, <b>sites</b> e <b>landing pages de alta conversão</b>, e desenvolvo meus próprios aplicativos web, como o <a href="https://github.com/viiniiciuz/financeirodesigner">Zentrix Flow</a>.
 </p>
 
-<p align="center">
+<p>
   <a href="https://www.instagram.com/viiniciuz.design/"><img src="https://img.shields.io/badge/Instagram-@viiniciuz.design-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Vinicius-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.behance.net/"><img src="https://img.shields.io/badge/Behance-Portfólio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
@@ -17,16 +17,16 @@ Transformo marcas invisíveis em marcas que vendem. Crio <b>identidades visuais<
 
 ### 🎨 Design
 
-<p align="center">
+<p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" title="Figma">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" height="40" alt="Illustrator" title="Illustrator">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="Photoshop" title="Photoshop">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-original.svg" height="40" alt="Illustrator" title="Illustrator">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="40" alt="Photoshop" title="Photoshop">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="Canva" title="Canva">
 </p>
 
 ### 💻 Linguagens e Tecnologias
 
-<p align="center">
+<p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML" title="HTML">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS" title="CSS">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript">&nbsp;
@@ -40,7 +40,7 @@ Transformo marcas invisíveis em marcas que vendem. Crio <b>identidades visuais<
 
 ### 📊 Estatísticas
 
-<p align="center">
+<p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=viiniiciuz&show_icons=true&locale=pt-br&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viiniiciuz&layout=compact&locale=pt-br&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas">
 </p>
